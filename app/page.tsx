@@ -209,7 +209,7 @@ function SpeedRing() {
 function FloatingCTA({ visible }: { visible: boolean }) {
   return (
     <div style={{
-      position: "fixed", bottom: 24, left: "50%", transform: "translateX(-50%)",
+      position: "fixed", bottom: 24, left: "50%",
       zIndex: 100,
       opacity: visible ? 1 : 0,
       transform: `translateX(-50%) translateY(${visible ? 0 : 30}px)`,
